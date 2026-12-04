@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    height: 100vh;
+    background: linear-gradient( to left,  yellow, rgb(255, 169, 183), rgb(88, 22, 22), green); 
+    color: red;
+}
+.titulo {
+    display: flex;
+    justify-content: center;
+
+    color: blueviolet;
+}
+.container {
+    display: flex;
+    padding: 6%;
+}
+
+.salve {
+    display: flex;
+}
+
+.receita {
+    display: flex;
+    justify-content: center;
+
+}
+
+.tipo {
+    display: flex;
+}
